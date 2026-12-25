@@ -50,10 +50,10 @@ import com.alya.desktop.ui.rememberHovered
  * Licensed under GPL-3.0
  */
 
-private const val WEBSITE = "https://www.rajendrapandey.info.np/"
-private const val GITHUB = "https://github.com/rajendra7169"
-private const val INSTAGRAM = "https://www.instagram.com/raja.indra7169"
-private const val AVATAR = "https://github.com/rajendra7169.png"
+private const val WEBSITE = "https://riynkkazis.github.io/alya/"
+private const val GITHUB = "https://github.com/riynkkazis"
+private const val INSTAGRAM = "https://www.instagram.com/riynkk_/"
+private const val AVATAR = "https://github.com/riynkkazis.png"
 
 /**
  * Who made this.
@@ -101,7 +101,7 @@ fun AboutSection(
             }
 
             Text(
-                "I'm Riyank Azis, an independent app developer from Nepal who loves " +
+                "I'm Riyank Azis, an independent app developer who loves " +
                     "turning ideas into polished, everyday experiences. Alya is my take " +
                     "on music streaming — fast, beautiful and personal — crafted from the " +
                     "ground up with Kotlin and Compose. I care about the little details " +
@@ -180,9 +180,9 @@ private fun CoffeeDialog(onDismiss: () -> Unit) {
 private class OtherApp(val name: String, val line: String, val icon: String, val url: String)
 
 private val otherApps = listOf(
-    OtherApp("Blazix", "Videos with no ads, offline and in a popup", "apps/blazix.png", "https://github.com/rajendra7169/blazix"),
-    OtherApp("Blazbuds", "Control your wireless earbuds", "apps/blazbuds.png", "https://github.com/rajendra7169/blazbuds"),
-    OtherApp("Fitevo", "Fitness, food and workouts with AI", "apps/fitevo.png", "https://github.com/rajendra7169/fitevo"),
+    OtherApp("Blazix", "Videos with no ads, offline and in a popup", "apps/blazix.png", "https://github.com/riynkkazis/blazix"),
+    OtherApp("Blazbuds", "Control your wireless earbuds", "apps/blazbuds.png", "https://github.com/riynkkazis/blazbuds"),
+    OtherApp("Fitevo", "Fitness, food and workouts with AI", "apps/fitevo.png", "https://github.com/riynkkazis/fitevo"),
 )
 
 @Composable
