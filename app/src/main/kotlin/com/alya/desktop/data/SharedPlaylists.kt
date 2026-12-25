@@ -21,7 +21,7 @@ import java.util.Base64
  */
 object SharedPlaylists {
 
-    const val BASE = "https://rajendra7169.github.io/alya/playlist#"
+    const val BASE = "https://riynkkazis.github.io/alya/playlist#"
     private const val FORMAT = "1"
 
     /**
