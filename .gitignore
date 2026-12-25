@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+
+# Packaging output
+/release/
+*.deb
+*.msi
+*.exe
+*.AppImage
+
+# Local
+local.properties
+*.log
+
+# Fetched at package time, not stored here
+app/resources/windows/
+Screenshots/
+
+# Release artefacts, built not committed
+*.tar.gz
+
+# Python caches from the scripts/ tools
+__pycache__/
