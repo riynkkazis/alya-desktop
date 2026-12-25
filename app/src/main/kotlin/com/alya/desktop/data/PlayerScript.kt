@@ -62,7 +62,7 @@ object PlayerScript {
      */
     private val TABLES = listOf(
         "https://gitlab.com/hackerraja7169/alya/-/raw/player-configs/player_configs.json",
-        "https://cdn.jsdelivr.net/gh/rajendra7169/alya@player-configs/player_configs.json",
+        "https://cdn.jsdelivr.net/gh/riynkkazis/alya@player-configs/player_configs.json",
         "https://raw.githubusercontent.com/MetrolistGroup/faraday/master/registry/player_configs.json",
     )
 
