@@ -339,6 +339,6 @@ sources, and the open podcast directory every podcast application reads.
 
 Made with ❤️ by **Riyank Azis**
 
-[Website](https://www.rajendrapandey.info.np/) · [GitHub](https://github.com/riynkkazis) · [Instagram](https://www.instagram.com/raja.indra7169)
+[Website](https://www.riynkkazis.github.io/alya/) · [GitHub](https://github.com/riynkkazis) · [Instagram](https://www.instagram.com/riynkk_)
 
 </div>
