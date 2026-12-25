@@ -23,7 +23,7 @@ import java.util.Locale
  * program exists not to do, even when the facts are dull.
  */
 object BugReport {
-    private const val OWNER = "rajendra7169"
+    private const val OWNER = "riynkkazis"
     private const val REPO = "alya-desktop"
     private const val EMAIL = "riynkkazis@gmail.com"
 
