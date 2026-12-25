@@ -33,7 +33,7 @@ you want the source.
 | **Linux**<br><sub>deb, AppImage or tar.gz</sub> | [rajendra7169/alya-desktop](https://github.com/rajendra7169/alya-desktop) **← you are here** |
 | **iPhone**<br><sub>sideloaded</sub> | [rajendra7169/alya-ios](https://github.com/rajendra7169/alya-ios) · ▶ [how to install (video)](https://youtu.be/H0TF7mbJVbM) |
 
-Screenshots, install guides and everything else: **[alya website](https://rajendra7169.github.io/alya/)**
+Screenshots, install guides and everything else: **[alya website](https://riynkkazis.github.io/alya/)**
 
 ---
 
