@@ -44,7 +44,7 @@ import java.net.URI
 object Updates {
 
     /** Where releases are published. */
-    private const val OWNER = "rajendra7169"
+    private const val OWNER = "riynkkazis"
     private const val REPO = "alya-desktop"
 
     /** Alya's own description of the newest version, kept beside its website. */
